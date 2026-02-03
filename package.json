@@ -1,0 +1,31 @@
+{
+  "name": "my-gemini-app",
+  "version": "1.0.1",
+  "description": "RESTful API service untuk integrasi Google Gemini 2.5 Flash menggunakan Express dan Node.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "lint": "echo \"Linting configuration...\" && exit 0"
+  },
+  "keywords": [
+    "gemini-ai",
+    "google-genai",
+    "express",
+    "rest-api",
+    "artificial-intelligence",
+    "backend"
+  ],
+  "author": "Nama Anda",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.39.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "multer": "^2.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
